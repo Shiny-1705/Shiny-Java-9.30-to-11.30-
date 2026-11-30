@@ -1,0 +1,98 @@
+
+### 1\. Predefined methods
+
+String methods
+
+* Find the length of `"Programming"`.
+
+* Convert `"java programming"` into uppercase.
+
+* Convert `"WELCOME"` into lowercase.
+
+* Print the first and last characters of a string.
+
+* Check whether `"Java"` is present in `"I love Java"`.
+
+* Check whether two strings are equal.
+
+* Remove leading and trailing spaces using `trim()`.
+
+* Replace `"Python"` with `"Java"` in a sentence.
+
+Math methods
+
+* Find the square root of 144.
+
+* Find the largest of three numbers using `Math.max()`.
+
+* Find the smallest of three numbers using `Math.min()`.
+
+* Find the absolute value of -250.
+
+* Calculate using `Math.pow()`.
+
+* Generate a random number between 1 and 100.
+
+Character methods
+
+* Check whether a character is a letter.
+
+* Check whether a character is a digit.
+
+* Convert lowercase to uppercase.
+
+* Check whether a character is uppercase or lowercase.
+
+* Check whether a character is a whitespace.
+
+### 2\. Static method tasks
+
+* Create a method to print your name.
+
+* Create a method to add two numbers.
+
+* Create a method to return your age.
+
+* Create a method to multiply two numbers and return the result.
+
+* Create a method to check even or odd.
+
+* Create a method to find the largest of two numbers.
+
+* Create a method to find the largest of three numbers.
+
+* Create a method to check positive, negative or zero.
+
+* Create a method to calculate the square of a number.
+
+* Create a method to check whether a number is divisible by 5.
+
+### 3\. Instance method tasks
+
+* Create an object and print `"Welcome to Java"`.
+
+* Create an instance method to add two numbers.
+
+* Create an instance method to return a student's mark.
+
+* Create an instance method to calculate multiplication.
+
+* Create an instance method to check even or odd.
+
+* Create an instance method to find the largest of two numbers.
+
+* Create an instance method to calculate the area of a rectangle.
+
+* Create an instance method to calculate simple interest.
+
+### 4\. Combined interview practice
+
+* Create a static method to check whether a string is a palindrome.
+
+* Create an instance method to count vowels in a string.
+
+* Create a static method to reverse a number.
+
+* Create an instance method to find the factorial of a number.
+
+* Create a static method to find the sum of digits.
