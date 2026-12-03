@@ -1,0 +1,96 @@
+File Handling 
+
+### Level 1: Basic File Operations
+
+* Write a Java program to create a file named `student.txt`.
+
+* Write a program to check whether a file already exists.
+
+* Create a folder named `StudentDetails` using Java.
+
+* Write a program to create a file inside the `StudentDetails` folder.
+
+* Write a program to delete a file using the `delete()` method.
+
+### Level 2: Write and Append
+
+6\. Write a Java program to write the following details into `student.txt`:
+
+* Name: Kanishka
+
+* Course: Java
+
+* Age: 23
+
+7\. Write a program to store employee details in a file:
+
+* Employee ID
+
+* Employee Name
+
+* Department
+
+* Salary
+
+8\. Write a program to append the following text to an existing file:
+
+`"She is learning Java File Handling"`
+
+9\. Write a program to write five student names into a text file.
+
+10\. Write a program to append a new student name without deleting the existing content.
+
+### Level 3: Read File
+
+11\. Write a Java program to read and display the complete content of a text file using `FileReader` and `while` loop.
+
+12\. Read a file character by character using a `for` loop.
+
+13\. Write a program to read a file and count the total number of characters.
+
+14\. Write a program to count the number of lines in a text file.
+
+15\. Write a program to read and display employee details stored in a file.
+
+### Level 4: File Path Operations
+
+16\. Write a program to check whether `student.txt` exists using `exists()`.
+
+17\. Display whether a file has read permission using `canRead()`.
+
+18\. Display whether a file has write permission using `canWrite()`.
+
+19\. Display the following information about a file:
+
+* File name
+
+* Parent folder
+
+* File path
+
+* Absolute path
+
+Exceptional Handling 
+
+Level 1: Basic try-catch
+Write a Java program to handle division by zero using ArithmeticException.
+Write a program to handle ArrayIndexOutOfBoundsException.
+Write a program to handle NullPointerException.
+Write a program to handle NumberFormatException.
+Write a program to handle StringIndexOutOfBoundsException.
+
+6. Write a program using multiple catch blocks to handle different exceptions.
+7. Write a program that handles both ArithmeticException and ArrayIndexOutOfBoundsException.
+8. Write a program to handle invalid number conversion and division by zero using separate catch blocks.
+Level 3: Finally block
+9. Write a program using try-catch-finally.
+10. Write a program to demonstrate that the finally block executes even when an exception occurs.
+11. Write a program to close a file using the finally block.
+Level 4: throw and throws
+12. Write a program to check voting eligibility using throw. If age is below 18, throw an exception.
+13. Write a program to check whether a student has passed or failed. If marks are below 40, throw an exception.
+14. Write a program using throws IOException while reading a file.
+Level 5: Re-throwing and Ducking
+16. Write a program to demonstrate re-throwing an exception from one method to another.
+17. Write a program where an exception occurs in a user-defined method and is handled in the main method using throws and try-catch.
+18. Write a program to demonstrate exception propagation using three methods.
