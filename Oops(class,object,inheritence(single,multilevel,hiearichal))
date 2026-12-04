@@ -1,0 +1,124 @@
+package hiii;
+import java.util.Scanner;
+import java.io.*;
+//public class student
+//class + object
+//	    String course = "Java";
+//	    void display() 
+//	    {
+//	        System.out.println("Course: " + course);
+//	    }
+//	    public static void main(String[] args) 
+//	    {
+//	        student s = new student();
+//	        s.display();
+	        
+//Multiple object
+//	        String name;
+//	        int age;
+//	        String course;
+//	        void display() {
+//	        	System.out.println("Student details");
+//	        	System.out.println("Name:"+name);
+//	        	System.out.println("Age:"+age);
+//	        	System.out.println("Course:"+course);
+//	        }
+//	        public static void main(String[] args)
+//	        {
+//Static values	        	
+//	        	student s1=new student();
+//	        	s1.name="Kanishka";
+//	        	s1.age=23;
+//	        	s1.course="Java";
+//	        	student s2=new student();
+//	        	s2.name="Kani";
+//	        	s2.age=22;
+//	        	s2.course="Python";
+//	        	s1.display();
+//	        	s2.display();   
+//User-input
+//	        	Scanner sc=new Scanner(System.in);
+//	        	student s1=new student();
+//	        	System.out.print("Enter name:");
+//	        	s1.name=sc.nextLine();
+//	        	System.out.print("Enter age:");
+//	        	s1.age=sc.nextInt();
+//	        	sc.nextLine();
+//	        	System.out.print("Enter course:");
+//	        	s1.course=sc.nextLine();
+//	        	s1.display();
+//	        	sc.close();
+
+package hiii;
+//class Ok 
+//Single Inheritence
+//{
+//    void bark() 
+//    {
+//        System.out.println("Ok inherited student");
+//    }
+//}
+//public class Inheritence extends Ok {
+//	    void study() 
+//	    {
+//	        System.out.println("Studying");
+//	    }
+//	    public static void main(String[] args) 
+//	    {
+//	    	Inheritence o = new Inheritence();
+//	        o.bark();
+//	        o.study();
+//	    }
+//	}
+//Multilevel
+//class grandfather{
+//	void fun1() {
+//		System.out.println("Grandfather");
+//	}
+//}
+//class Father extends grandfather{
+//	void fun2() {
+//		System.out.println("Father inherites grandfather");
+//	}
+//}
+//public class Inheritence extends Father{
+//	void fun3() {
+//		System.out.println("Son inherited father");
+//	}
+//	public static void main(String[]args) {
+//	    Inheritence m=new Inheritence();
+//		m.fun1();
+//		m.fun2();
+//		m.fun3();
+//Hiarchical
+		class Father{
+			void fun1() {
+				System.out.println("Father helps");
+			}
+		}
+		class Mother extends Father{
+			void fun2() {
+				System.out.println("Mother asks father");
+			}
+		}
+		class sister extends Father{
+			void fun2() {
+				System.out.println("sister asks father");
+			}
+		}
+		public class Inheritence extends Father{
+			void fun3() {
+				System.out.println("You need money");
+			}
+			public static void main(String[]args) {
+			    Mother m=new Mother();
+			    m.fun1();
+			    m.fun2();
+			    sister s=new sister();
+			    s.fun1();
+			    s.fun2();
+			    Inheritence i=new Inheritence();
+			    i.fun1();
+			    i.fun3();
+	}
+}
