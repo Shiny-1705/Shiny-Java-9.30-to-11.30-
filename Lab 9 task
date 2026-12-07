@@ -1,0 +1,216 @@
+
+
+### Part 1 – Class and Object
+
+Task 1: Student Details
+
+Create a class named `Student`.
+
+Requirements:
+
+* Create the following variables:
+
+    * studentId
+
+    * studentName
+
+    * department
+
+    * mark
+
+* Create a method `displayDetails()` to display student information.
+
+* Create an object in the main method.
+
+* Get student details from the user using Scanner.
+
+* Display the entered details.
+
+Sample Output:
+
+```text
+Enter Student ID: 101
+Enter Name: Arun
+Enter Department: CSE
+Enter Mark: 85
+
+----- Student Details -----
+Student ID: 101
+Name: Arun
+Department: CSE
+Mark: 85
+```
+
+### Part 2 – Single Inheritance
+
+Task 2: Employee Salary System
+
+Create two classes:
+
+* `Employee` – Parent class
+
+* `Developer` – Child class
+
+Requirements:
+
+* Employee class should contain:
+
+    * employeeId
+
+    * employeeName
+
+    * basicSalary
+
+* Create a method to display employee details.
+
+* Developer class should inherit Employee.
+
+* Add a variable `bonus`.
+
+* Create a method to calculate total salary.
+
+Formula:
+
+Total Salary = Basic Salary + Bonus
+
+Sample Output:
+
+```text
+Employee Name: Arun
+Employee ID: 101
+Basic Salary: 25000
+Bonus: 5000
+Total Salary: 30000
+```
+
+### Part 3 – Multilevel Inheritance
+
+Task 3: Educational Information System
+
+Create three classes:
+
+* `Person` – Grandparent
+
+* `Student` – Parent
+
+* `Result` – Child
+
+Requirements:
+
+* Person class:
+
+    * name
+
+    * age
+
+* Student class:
+
+    * rollNumber
+
+    * department
+
+* Result class:
+
+    * mark1
+
+    * mark2
+
+    * total
+
+* Use multilevel inheritance.
+
+* Display all information and calculate total marks.
+
+Sample Output:
+
+```text
+Name: Priya
+Age: 20
+Roll Number: 101
+Department: IT
+Mark 1: 85
+Mark 2: 90
+Total: 175
+```
+
+### Part 4 – Hierarchical Inheritance
+
+Task 4: Bank Account System
+
+Create one parent class and two child classes.
+
+* `BankAccount` – Parent class
+
+* `SavingsAccount` – Child class 1
+
+* `CurrentAccount` – Child class 2
+
+Requirements:
+
+BankAccount:
+
+* accountNumber
+
+* accountHolder
+
+* balance
+
+SavingsAccount:
+
+* interestRate
+
+* calculateInterest()
+
+CurrentAccount:
+
+* overdraftLimit
+
+* displayOverdraft()
+
+Both child classes must inherit the BankAccount class.
+
+Sample Output:
+
+```text
+Savings Account
+Account Holder: Arun
+Balance: 50000
+Interest: 2500
+
+Current Account
+Account Holder: Priya
+Balance: 75000
+Overdraft Limit: 10000
+```
+
+### Part 5 – Combined OOP Challenge
+
+Task 5: Company Management System
+
+Create the following inheritance structure:
+
+```text
+             Person
+               |
+            Employee
+               |
+       -----------------
+       |               |
+    Manager         Trainer
+```
+
+Requirements:
+
+* Person class – name, age.
+
+* Employee class – employeeId, salary.
+
+* Manager class – teamSize, department.
+
+* Trainer class – subject, experience.
+
+* Use hierarchical inheritance.
+
+* Create objects for Manager and Trainer.
+
+* Display their complete details.
