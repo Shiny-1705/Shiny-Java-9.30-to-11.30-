@@ -1,0 +1,125 @@
+package hiii;
+----------Interface-------------
+---------Single Interface-----------
+//interface Animal{
+//	void sound();
+//}
+//class Dog implements Animal{
+//	public void sound() {
+//		System.out.println("Dog");
+//	}
+//}
+//public class Inheritence{
+//	public static void main(String[]args) {
+//		Dog d=new Dog();
+//		d.sound();
+		
+------------Multiple Interface-------------
+//	interface Student{
+//		void name();
+//		void department();
+//	}
+//	class Details implements Student{
+//		public void name() {
+//			System.out.println("Name:Kanishka");
+//	}
+//		public void department() {
+//			System.out.println("Departmentl:CS");
+//			}
+//		}
+//	public class Inheritence{
+//		public static void main(String[]args) {
+//			Details d=new Details();
+//			d.name();
+//			d.department();
+
+-----------------Multiple Inheritence with Interface---------------
+//	 interface Father{
+//		 void father();
+//	 }
+//	 interface Mother{
+//		 void mother();
+//		 }
+//	 class child implements Father,Mother{
+//		 public void father() {
+//			 System.out.println("Father");
+//		 }
+//		 public void mother() {
+//			 System.out.println("Mother");
+//		 }
+//	 }
+//	 public class Inheritence{
+//		 public static void main(String[]args) {
+//			 child c=new child();
+//			 c.father();
+//			 c.mother();
+
+---------------------Hybrid------------------------------
+//	class Person{
+//		void person() {
+//			System.out.println("Person Details");
+//		}
+//	}
+//	class Student extends Person{
+//		void student() {
+//			System.out.println("Student Details");
+//		}
+//	}
+//	interface sports{
+//		void play();
+//	}
+//	class Result extends Student implements sports{
+//		public void play() {
+//			System.out.println("Playing");
+//		}
+//		void result() {
+//			System.out.println("Student result");
+//		}
+//	}
+//	public class Inheritence{
+//		public static void main(String[]args) {
+//			Result r=new Result();
+//			r.person();
+//			r.play();
+//			r.result();
+//			r.student();
+//		}
+//	}
+	
+--------------//Constructor--------------------
+-----------//Without Parameters---------------
+//class Student
+//{
+//	Student()
+//	{
+//		System.out.println("Java");
+//	}
+//}
+//	public class Inheritence{
+//		public static void main(String[]args) 
+//		{
+//			Student s=new Student();
+//		}
+//	}
+
+----------//With Parameter-----------------
+//class Student
+//{
+//	String name;
+//	int age;
+//	Student(String n,int a){
+//		name=n;
+//		age=a;
+//	}
+//	void display() {
+//		System.out.println("Name:"+name);
+//		System.out.println("Age:"+age);
+//	}
+//}
+//public class Inheritence{
+//	public static void main(String[]args) 
+//	{
+//		Student s=new Student("Kani",23);
+//		s.display();
+//	}
+//}
