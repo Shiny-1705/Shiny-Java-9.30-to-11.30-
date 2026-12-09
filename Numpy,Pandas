@@ -1,0 +1,117 @@
+-----------Numpy------------------
+# Version
+# import numpy as np
+# print(np.__version__)
+
+# Creating an array
+# a=np.array([10,20,30,40,50])
+# print(a)
+
+# List vs array
+# b=[10,20,30]
+# print(b*2)
+# c=np.array([10,20,30])
+# print(c*2)
+
+# Arithmetic
+# import numpy as np
+# a=np.array([10,20,30])
+# b=np.array([2,3,4])
+# print("Add:",a+b)
+# print("Sub:",a-b)
+# print("Multiply:",a*b)
+# print("Div:",a/b)
+
+# 2D array
+# import numpy as np
+# a=np.array([[1,2,3],[4,5,6]])
+# print(a)
+
+#Creating zeros in an array
+# b=np.zeros(5)
+# print(b)
+
+#Creating ones in an array
+# c=np.ones(5)
+# print(c)
+
+# Range
+# a=np.arange(1,11)
+# print(a)
+
+#reshape
+# a=np.arange(1,7)
+# b=a.reshape(2,3)
+# print(b)
+
+# Array indexing
+# x=np.array([10,20,30,40,50,60])
+# print(x[1])
+# print(x[4])
+# print(x[::-1])
+# print(x[:-1])
+
+# print("Sum:",x.sum())
+# print("Minimum:",x.min())
+# print("Maximun:",x.max())
+# print("Mean:",x.mean())
+
+# Filter
+# x=np.array([0,1,2,3,4,5,6,50])
+# y=x[x>30]
+# print(y)
+# print(x[x!=0])
+# print(x[x==0])
+# print(x[x%2==0])
+
+----------Pandas-------------------
+import pandas as pd
+# print(pd.__version__)
+
+# Series
+# a=pd.Series([10,20,30,40])
+# print(a)
+
+# Change index value
+# a=pd.Series([10,20,30,40],index=['a','b','c','d'])
+# print(a)
+
+# Dataframe(row+column)
+# b={
+#     "Name":["Hari","Keerthi"],
+#     "Age":[10,20],
+#     "Course":["Python","Java"]}
+# df=pd.DataFrame(b)
+# print(df)
+# print(df["Name"])
+# print(df["Age"])
+# print(df[df["Age"]==20])
+
+# df=pd.DataFrame(b,index=["A","B"])
+# print(df.loc["A"])
+# Filter
+# r=df[df["Age"]==20]
+# print(r)
+# Update
+# df.loc[0,"Age"]=30
+# print(df)
+
+# b={
+#     "Name":["Hari","Keerthi","Deepak","Badriga"],
+#     "Age":[10,20,30,40]}
+# df=pd.DataFrame(b)
+# # print(df)
+# # First 2 numbers
+# print(df.head(2))
+# # Last value
+# print(df.tail(2))
+# #
+# print(df.columns.values)
+# print(df.max())
+# print(df.min())
+# print(df.sum())
+
+# csv read
+# import pandas as pd
+# a=pd.read_csv("C:\Lab Task Content\Lab Day 6.csv")
+# print(a)
