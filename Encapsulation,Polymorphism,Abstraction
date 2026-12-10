@@ -1,0 +1,157 @@
+//Encapsulation
+//package hiii;
+//class Encapsultio
+//{
+//    private String name = "Kanishka";
+//    private int age = 23;
+//
+//    public String getName()
+//    {
+//        return name;
+//    }
+//
+//    public int getAge()
+//    {
+//        return age;
+//    }
+//}
+//public class Encapsultion
+//{
+//    public static void main(String[] args)
+//    {
+//        Encapsultio e = new Encapsultio();
+//
+//        System.out.println(e.getName());
+//        System.out.println(e.getAge());
+//    }
+//}
+
+//ATM Banking system
+
+//package hiii;
+//import java.util.Scanner;
+//class Bank{
+//	private double balance=5000;
+//	public void deposit(double amount) {
+//		if(amount>0) {
+//			System.out.println("Amount deposited");
+//		}
+//		else {
+//			System.out.println("Invalid");
+//		}
+//	}
+//	public double getBalance() {
+//		return balance;
+//	}
+//}
+//public class Encapsulation{
+//	public static void main(String[]args) {
+//		Scanner sc=new Scanner(System.in);
+//		Bank b=new Bank();
+//		System.out.println("1.Deposit");
+//		System.out.println("2.Check Balance");
+//		System.out.println("Enter choice:");
+//		int choice =sc.nextInt();
+//		if (choice==1) {
+//			System.out.println("Enter amount:");
+//			double amount=sc.nextDouble();
+//			b.deposit(amount);
+//		}
+//		else if(choice==2) {
+//			System.out.println("Balance:"+b.getBalance());
+//		}
+//		else {
+//			System.out.println("Invalid");
+//		}
+//		sc.close();
+//	}
+//}
+
+
+//Polymorphism
+//Method Overloading
+//package hiii;
+//class Calculator{
+//	void add(int a,int b) {
+//		System.out.println("Addition:"+(a+b));
+//	}
+//	void add(int a,int b,int c) {
+//		System.out.println("Addition:"+(a+b+c));
+//	}
+//	void add(int a,int b,int c,int d) {
+//		System.out.println("Addition:"+(a+b+c+d));
+//	}
+//}
+//public class Encapsulation{
+//	public static void main(String[]args) {
+//		Calculator c=new Calculator();
+//		c.add(10, 20);
+//		c.add(10, 20, 30);
+//		c.add(10,20,30,40);
+//	}
+//}
+
+//Method Over-riding
+//package hiii;
+//class Animal{
+//	void sound() {
+//		System.out.println("Animal");
+//	}
+//}
+//class dog extends Animal{
+//	void sound() {
+//		System.out.println("Dog");
+//	}
+//}
+//class cat extends Animal{
+//	void sound() {
+//		System.out.println("Cat");
+//	}
+//}
+//public class Encapsulation{
+//	public static void main(String[]args) {
+//		dog d=new dog();
+//		cat c=new cat();
+//		d.sound();
+//		c.sound();
+//	}
+//}
+
+//Abstraction
+//package hiii;
+//abstract class Animal{
+//	abstract void sound();
+//}
+//class dog extends Animal{
+//	void sound() {
+//		System.out.println("Dog");
+//	}
+//}
+//public class Encapsulation{
+//	public static void main(String[]args) {
+//		dog d=new dog();
+//		d.sound();
+//	}
+//}
+
+//Abstarction with normal methods
+//Abstraction
+//package hiii;
+//abstract class Animal{
+//	abstract void sound();
+//	void eat() {
+//		System.out.println("Animal");
+//	}
+//}
+//class dog extends Animal{
+//	void sound() {
+//		System.out.println("Dog");
+//	}
+//}
+//public class Encapsulation{
+//	public static void main(String[]args) {
+//		dog d=new dog();
+//		d.sound();
+//		d.eat();
+//	}
+//}
