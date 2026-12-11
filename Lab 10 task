@@ -1,0 +1,177 @@
+
+### 1\. Encapsulation – Data Hiding
+
+Task 1: Bank Account Management
+
+Scenario: A bank wants to protect customer account details.
+
+Requirements:
+
+* Create a class `BankAccount`.
+
+* Create private variables `accountHolder`, `accountNumber` and `balance`.
+
+* Create setter and getter methods.
+
+* Create a deposit method.
+
+* Do not allow negative deposit amounts.
+
+* Display account details and balance.
+
+Expected output:
+
+```text
+Account Holder: Arun
+Account Number: 12345
+Initial Balance: 5000
+Deposit Amount: 2000
+Updated Balance: 7000
+```
+
+Task 2: Student Mark Management
+
+Scenario: A college wants to store student marks securely.
+
+Requirements:
+
+* Class name: `Student`
+
+* Private variables: `name`, `mark`
+
+* Use getter and setter methods.
+
+* Accept marks only between 0 and 100.
+
+* Display student details.
+
+Task 3: Employee Salary Management
+
+Scenario: A company wants to protect employee salary information.
+
+Requirements:
+
+* Class name: `Employee`
+
+* Private variables: `employeeName`, `salary`
+
+* Use getter and setter methods.
+
+* Do not allow negative salary.
+
+* Display employee details.
+
+### 2\. Abstraction – Implementation Hiding
+
+Task 1: Vehicle Management System
+
+Scenario: A vehicle showroom has different vehicles. Each vehicle starts differently.
+
+Requirements:
+
+* Create an abstract class `Vehicle`.
+
+* Create an abstract method `start()`.
+
+* Create child classes `Car` and `Bike`.
+
+* Implement the `start()` method differently in each class.
+
+* Display the output.
+
+Expected output:
+
+```text
+Car starts using a key.
+Bike starts using a self-start button.
+```
+
+Task 2: Online Payment System
+
+Scenario: An online shopping application supports different payment methods.
+
+Requirements:
+
+* Abstract class: `Payment`
+
+* Abstract method: `pay()`
+
+* Child classes: `UPI`, `CreditCard`, `Cash`
+
+* Implement different payment messages.
+
+* Display payment details.
+
+Task 3: Shape Calculator
+
+Scenario: A geometry application calculates different shapes.
+
+Requirements:
+
+* Abstract class: `Shape`
+
+* Abstract method: `area()`
+
+* Child classes: `Circle`, `Rectangle`
+
+* Calculate and display their areas.
+
+### 3\. Polymorphism – One Name, Many Forms
+
+Task 1: Calculator (Method Overloading)
+
+Scenario: A calculator performs addition in different ways.
+
+Requirements:
+
+* Create class `Calculator`.
+
+* Create three methods with the same name `add()`.
+
+* First method: Add two integers.
+
+* Second method: Add three integers.
+
+* Third method: Add two decimal numbers.
+
+* Display all results.
+
+Task 2: Animal Sounds (Method Overriding)
+
+Scenario: Different animals produce different sounds.
+
+Requirements:
+
+* Parent class: `Animal`
+
+* Method: `sound()`
+
+* Child classes: `Dog`, `Cat`, `Cow`
+
+* Override the `sound()` method.
+
+* Display different sounds.
+
+Expected output:
+
+```text
+Dog barks
+Cat meows
+Cow moos
+```
+
+Task 3: Employee Work (Method Overriding)
+
+Scenario: Different employees perform different types of work.
+
+Requirements:
+
+* Parent class: `Employee`
+
+* Method: `work()`
+
+* Child classes: `Manager`, `Developer`, `Trainer`
+
+* Override the `work()` method.
+
+* Display their respective work descriptions.
