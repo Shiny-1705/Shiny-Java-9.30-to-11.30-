@@ -1,0 +1,112 @@
+POJO stands for Plain Old Java Object.
+
+A POJO is a simple Java class that contains:
+- Private variables (data members).
+- Public getter and setter methods.
+
+
+- Constructors (optional).
+- No special inheritance or interface is required.
+Purpose: POJO is used to store and transfer data between different parts of an application.
+
+Access Modifier and Non-Access Modifier
+In Java, modifiers are keywords used to control the accessibility and behaviour of classes, variables, methods and constructors.
+
+There are two types:
+1. Access Modifiers
+2. Non-Access Modifiers
+
+1. Access Modifiers
+Access modifiers define where a class, variable, method or constructor can be accessed.
+
+Java has 4 access modifiers.
+private  		           
+Default
+protected	
+public	
+
+*Default and protected have specific inheritance rules. Protected is accessible in another package through subclass inheritance.
+Example
+class Student {
+
+    private int age = 21;
+    public String name = "Shiny";
+    protected int marks = 90;
+    int id = 101;  // Default
+
+}
+
+
+Remember:
+- private – Only within the same class.
+- default – Within the same package.
+- protected – Same package + subclasses in other packages.
+- public – Accessible from anywhere.
+
+2. Non-Access Modifiers
+Non-access modifiers define the behaviour or characteristics of Java elements.
+
+Important non-access modifiers:
+
+Modifier	                       Purpose
+static	        Belongs to the class rather than an individual object.
+final	        Prevents modification, overriding or inheritance depending on usage.
+abstract	Declares incomplete classes or methods.
+synchronized	Controls access to a method or block by multiple threads.
+native	        Indicates a method implemented in another language.
+transient	Excludes a variable from default serialization.
+volatile	Ensures visibility of variable updates across threads.
+strictfp	Historically controlled floating-point consistency; redundant in modern Java.
+
+Example 1: Static
+class Student {
+
+    static String college = "ABC College";
+
+    public static void main(String[] args) {
+
+        System.out.println(Student.college);
+
+    }
+}
+
+
+Output:
+ABC College
+
+
+Example 2: Final
+class Demo {
+
+    final int age = 21;
+
+    public static void main(String[] args) {
+
+        Demo d = new Demo();
+
+        System.out.println(d.age);
+
+    }
+}
+
+
+Output:
+21
+
+
+Here, age cannot be reassigned because it is declared as final.
+Example 3: Abstract
+abstract class Animal {
+
+    abstract void sound();
+
+}
+
+class Dog extends Animal {
+
+    void sound() {
+        System.out.println("Dog barks");
+    }
+
+}
+
