@@ -1,0 +1,48 @@
+package hiii;
+import java.io.*;
+//Serialization
+//class Student implements Serializable{
+//	int id=101;
+//	String name="Kanishka";
+//}
+//public class serialization {
+//	public static void main(String[] args) {
+//		try {
+//			Student s=new Student();
+//				FileOutputStream f=new FileOutputStream("student.txt");
+//				ObjectOutputStream o=new ObjectOutputStream(f);
+//				o.writeObject(s);
+//				o.close();
+//				f.close();
+//				System.out.println("Serialization successful");
+//	}catch (Exception e) {
+//		System.out.println(e);
+//	}
+//}
+	
+//Deserialization
+class Student implements Serializable {
+    int id;
+    String name;
+}
+public class serialization {
+    public static void main(String[] args) {
+        try {
+            FileInputStream f = new FileInputStream("student.txt");
+            ObjectInputStream o = new ObjectInputStream(f);
+            Student s = (Student) o.readObject();
+            System.out.println("Student ID: " + s.id);
+            System.out.println("Student Name: " + s.name);
+            o.close();
+            f.close();
+            System.out.println("Deserialization Successful");
+        } catch (Exception e) {
+            System.out.println(e);
+        }
+    }
+}
+
+
+
+
+
