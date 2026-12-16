@@ -1,0 +1,46 @@
+package hiii;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JButton;
+import javax.swing.JTextField;
+public class JFrameDemo {
+    public static void main(String[] args) {
+//Creating a window
+//        JFrame f = new JFrame("First Window");
+//        f.setSize(500, 300);
+//        f.setLayout(null);
+//        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+//        f.setVisible(true);
+        
+// Label
+//        JFrame f = new JFrame("First Window");
+//        JLabel l= new JLabel("Welcome to java");
+//        l.setBounds(100,100,250,30);
+//        f.add(l);
+//        f.setSize(400, 300);
+//        f.setLayout(null);
+//        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+//        f.setVisible(true);
+        
+//Button
+//        JFrame f = new JFrame("Button Window");
+//        JButton b= new JButton("Button");
+//        b.setBounds(150,100,120,40);
+//        f.add(b);
+//        f.setSize(400, 300);
+//        f.setLayout(null);
+//        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+//        f.setVisible(true);
+    	
+// JTextField--->Line input from users
+//    	JFrame f = new JFrame("JField Text");
+//    	JTextField t= new JTextField();
+//    	t.setBounds(100,100,200,30);
+//        f.add(t);
+//        f.setSize(400, 300);
+//        f.setLayout(null);
+//        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+//        f.setVisible(true);
+    	
+    }
+}
